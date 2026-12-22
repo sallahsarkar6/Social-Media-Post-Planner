@@ -158,7 +158,8 @@ The project can be extended with the following features:
 
 **Suman Singha**
 
-Made with ❤️ using HTML, CSS and JavaScript.
+GitHub: [@sallahsarkar6](https://github.com/sallahsarkar6)
+
 
 ---
 
