@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planly - Social Media Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+        <aside class="sidebar">
+
+            <div class="logo">
+                Planner
+            </div>
+
+            <p class="menu-label">WORKSPACE</p>
+
+            <nav>
+                <a href="#dashboard" class="nav-link active">▦ Dashboard</a>
+                <a href="#createSection" class="nav-link">＋ Create Post</a>
+                <a href="#postsSection" class="nav-link">▣ Content Calendar</a>
+            </nav>
+
+            
+
+        </aside>
+        <main class="main-content" id="dashboard">
+
+            <header class="topbar">
+                
+
+                
+            </header>
+            <section class="welcome">
+
+                <div class="welcome-content">
+                    <span class="workspace-tag"> YOUR CREATIVE WORKSPACE</span>
+
+                    <h1>Plan smarter.<br>Post better.</h1>
+
+                    <p>
+                        Organize your social media content,
+                        manage your ideas and stay consistent.
+                    </p>
+
+                    <a href="#createSection" class="create-btn">
+                        + Create a Post
+                    </a>
+                </div>
+
+                <div class="welcome-decoration">✦</div>
+
+            </section>
+            <div class="dashboard-grid">
+
+                <section class="panel create-panel" id="createSection">
+
+                    <div class="panel-heading">
+                        <div>
+                            
+                            <h2>Create a Post</h2>
+                            
+                        </div>
+
+                        <div class="heading-icon">✎</div>
+                    </div>
+
+
+                    <form id="postForm">
+
+                        <label for="platform">Social Platform</label>
+
+                        <select id="platform" required>
+                            <option value="">Choose platform</option>
+                            <option value="Instagram">Instagram</option>
+                            <option value="Facebook">Facebook</option>
+                            <option value="Twitter">Twitter</option>
+                            <option value="LinkedIn">LinkedIn</option>
+                        </select>
+
+
+                        <label for="date">Schedule Date</label>
+
+                        <input type="date" id="date" required>
+
+
+                        <label for="caption">Post Caption</label>
+
+                        <textarea id="caption" placeholder="Write something amazing..." rows="5" required></textarea>
+
+
+
+                        <label>Post Media</label>
+
+                        <div class="media-upload">
+
+                            <label for="mediaFile" class="upload-box">
+
+                                <span class="upload-icon">＋</span>
+
+                                <strong>Upload photo or video</strong>
+
+                                <small>JPG, PNG, WEBP, MP4 or WEBM</small>
+
+                                <span class="upload-button">
+                                    Choose Media
+                                </span>
+
+                            </label>
+
+                            <input type="file" id="mediaFile"
+                                accept="image/jpeg,image/png,image/webp,video/mp4,video/webm">
+
+                            <div id="mediaPreview" class="media-preview"></div>
+
+                        </div>
+
+
+                        <label for="status">Post Status</label>
+
+                        <select id="status" required>
+                            <option value="Draft">Draft</option>
+                            <option value="Scheduled">Scheduled</option>
+                            <option value="Published">Published</option>
+                        </select>
+
+
+                        <button type="submit" class="submit-btn">
+                            Save Your Post →
+                        </button>
+
+                    </form>
+
+                </section>
+
+
+                <section class="panel posts-panel" id="postsSection">
+
+                    <div class="panel-heading">
+                        <div>
+                            
+                            <h2>Your Content Calendar</h2>
+                            
+                        </div>
+
+                        <div class="heading-icon blue-icon">▦</div>
+                    </div>
+                    <div class="calendar-header">
+
+                        <h3 id="calendarMonth"></h3>
+
+                        <div class="calendar-arrows">
+                            <button type="button" id="prevWeek">‹</button>
+                            <button type="button" id="nextWeek">›</button>
+                        </div>
+
+                    </div>
+                    <div class="calendar-strip" id="calendarStrip"></div>
+                    <div class="selected-date-heading">
+
+                        <div>
+                            <span class="section-tag">YOUR SCHEDULE</span>
+                            <h3 id="selectedDateText">Your Posts</h3>
+                        </div>
+
+                        <select id="filterPlatform">
+                            <option value="All">All Platforms</option>
+                            <option value="Instagram">Instagram</option>
+                            <option value="Facebook">Facebook</option>
+                            <option value="Twitter">Twitter</option>
+                            <option value="LinkedIn">LinkedIn</option>
+                        </select>
+
+                    </div>
+                    <div id="postsContainer"></div>
+
+                </section>
+
+            </div>
+
+            <footer>
+                Made By Suman Singha
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
